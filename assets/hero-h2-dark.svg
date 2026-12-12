@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 456" width="960" height="456" role="img" aria-label="Charles-delapore Space-Time Prism Hero">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C18"/>
+      <stop offset="100%" stop-color="#14102B"/>
+    </linearGradient>
+    <linearGradient id="prism-u-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7C6BA8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4C3F78" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="prism-l-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B4D8A" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#1B2852" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .traj-pulse {
+      stroke-dasharray: 280;
+      stroke-dashoffset: 0;
+      animation: flow-draw 4.5s ease-in-out infinite alternate;
+    }
+    .anchor-halo {
+      animation: halo-pulse 3.2s ease-in-out infinite;
+    }
+    @keyframes flow-draw {
+      0% { stroke-dashoffset: 24; opacity: 0.88; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes halo-pulse {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.72; }
+    }
+  </style>
+
+  <rect width="960" height="456" fill="url(#bg-dark)"/>
+  <rect x="0.5" y="0.5" width="959" height="455" fill="none" stroke="#222C4D" stroke-width="1"/>
+
+  <polygon points="552.0,326.0 824.0,326.0 888.0,398.0 616.0,398.0" fill="#0E1530" stroke="#3D4D82" stroke-width="1.1"/>
+  <g><line x1="552.0" y1="326.0" x2="616.0" y2="398.0" stroke="#2A3763" stroke-width="0.75"/><line x1="552.0" y1="326.0" x2="824.0" y2="326.0" stroke="#2A3763" stroke-width="0.75"/><line x1="606.4" y1="326.0" x2="670.4" y2="398.0" stroke="#2A3763" stroke-width="0.75"/><line x1="564.8" y1="340.4" x2="836.8" y2="340.4" stroke="#2A3763" stroke-width="0.75"/><line x1="660.8" y1="326.0" x2="724.8" y2="398.0" stroke="#2A3763" stroke-width="0.75"/><line x1="577.6" y1="354.8" x2="849.6" y2="354.8" stroke="#2A3763" stroke-width="0.75"/><line x1="715.2" y1="326.0" x2="779.2" y2="398.0" stroke="#2A3763" stroke-width="0.75"/><line x1="590.4" y1="369.2" x2="862.4" y2="369.2" stroke="#2A3763" stroke-width="0.75"/><line x1="769.6" y1="326.0" x2="833.6" y2="398.0" stroke="#2A3763" stroke-width="0.75"/><line x1="603.2" y1="383.6" x2="875.2" y2="383.6" stroke="#2A3763" stroke-width="0.75"/><line x1="824.0" y1="326.0" x2="888.0" y2="398.0" stroke="#2A3763" stroke-width="0.75"/><line x1="616.0" y1="398.0" x2="888.0" y2="398.0" stroke="#2A3763" stroke-width="0.75"/></g>
+
+  <line x1="552.0" y1="326.0" x2="552.0" y2="96.0" stroke="#2A3763" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <line x1="824.0" y1="326.0" x2="824.0" y2="96.0" stroke="#2A3763" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <line x1="888.0" y1="398.0" x2="888.0" y2="168.0" stroke="#3D4D82" stroke-width="1"/>
+
+  <line x1="616.0" y1="398.0" x2="616.0" y2="154.0" stroke="#9D8DF1" stroke-width="1.4"/>
+  <polygon points="616.0,148.0 612.0,158.0 620.0,158.0" fill="#9D8DF1"/>
+  <text x="606.0" y="162.0" text-anchor="end" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#C4B5FD" font-weight="700">TIME (T)</text>
+
+  <polygon points="552.0,96.0 824.0,96.0 888.0,168.0 616.0,168.0" fill="none" stroke="#253059" stroke-width="0.8" stroke-dasharray="4 4"/>
+
+  <ellipse cx="716.6" cy="361.3" rx="98" ry="28" fill="#2D2452" fill-opacity="0.52" stroke="#7A6CB0" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="618.6" y1="246.3" x2="618.6" y2="361.3" stroke="#7A6CB0" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.7"/>
+  <line x1="814.6" y1="246.3" x2="814.6" y2="361.3" stroke="#7A6CB0" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.7"/>
+  <polyline points="677.8,363.4 700.5,370.6 736.0,367.8 701.4,353.4 736.6,356.2 755.5,359.1" fill="none" stroke="#DC3545" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.65"/>
+
+  <polygon points="677.8,345.0 618.6,246.3 814.6,246.3" fill="url(#prism-l-dark)" stroke="#6274AD" stroke-width="1"/>
+  <polygon points="755.5,147.5 618.6,246.3 814.6,246.3" fill="url(#prism-u-dark)" stroke="#9D8DF1" stroke-width="1"/>
+  <ellipse cx="716.6" cy="246.3" rx="98" ry="28" fill="#3B2E5A" fill-opacity="0.30" stroke="#C4B5FD" stroke-width="1.2"/>
+
+  <polyline class="traj-pulse" points="677.8,345.0 700.5,315.4 736.0,266.6 701.4,210.8 736.6,176.8 755.5,147.5" fill="none" stroke="#DC3545" stroke-width="2.4"/>
+  <circle class="anchor-halo" cx="677.8" cy="345.0" r="10" fill="none" stroke="#DC3545" stroke-width="1"/>
+  <circle class="anchor-halo" cx="755.5" cy="147.5" r="10" fill="none" stroke="#DC3545" stroke-width="1"/>
+  <circle cx="677.8" cy="345.0" r="5" fill="#DC3545" stroke="#EEF3FC" stroke-width="1.5"/>
+  <circle cx="755.5" cy="147.5" r="5" fill="#DC3545" stroke="#EEF3FC" stroke-width="1.5"/>
+
+  <text x="767.5" y="150.5" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#DC3545">ANCHOR (xⱼ, tⱼ)</text>
+  <text x="665.8" y="349.0" text-anchor="end" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#DC3545">ANCHOR (xᵢ, tᵢ)</text>
+  <text x="822.6" y="249.3" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="8.5" fill="#C4B5FD">STP</text>
+  <text x="720" y="426" text-anchor="middle" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" fill="#7E8CB0" letter-spacing="1.1">HÄGERSTRAND SPACE-TIME PRISM · POTENTIAL PATH AREA (X, Y, T)</text>
+
+  <rect x="36" y="42" width="46" height="3.5" fill="#DC3545"/>
+  <text x="36" y="68" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#9D8DF1" letter-spacing="2">TIME GEOGRAPHY // SPATIOTEMPORAL DATA MINING</text>
+  <text x="34" y="132" font-family="'Bebas Neue', 'Inter Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#EEF3FC" letter-spacing="2">CHARLES-DELAPORE</text>
+  <text x="36" y="162" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#A6B4D0">Engineering reproducible multi-source spatial pipelines,</text>
+  <text x="36" y="184" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#A6B4D0">engine-level performance benchmarks, and spatiotemporal</text>
+  <text x="36" y="206" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#A6B4D0">causal &amp; anomaly inference across space-time cubes.</text>
+
+  <g transform="translate(36, 250)">
+    <rect x="0" y="0" width="416" height="106" fill="#0F152B" stroke="#222C4D" stroke-width="1"/>
+    <rect x="0" y="0" width="3" height="106" fill="#9D8DF1"/>
+    <text x="16" y="24" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#C4B5FD" font-weight="700">SPATIOTEMPORAL ARCHITECTURE</text>
+    <text x="16" y="48" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#EEF3FC">T0  INGEST   ·  STAC / COG / GeoParquet / SQLite</text>
+    <text x="16" y="68" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#EEF3FC">T1  COMPUTE  ·  DuckDB-Spatial / Polars / 38.94×</text>
+    <text x="16" y="88" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#EEF3FC">T2  INFER    ·  Kulldorff Scan / GWR / Granger-FDR</text>
+  </g>
+
+  <text x="36" y="426" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#647499">501 ANNUAL COMMITS · 19 PUBLIC REPOS · PYTHON 3.12 · POSTGIS</text>
+</svg>

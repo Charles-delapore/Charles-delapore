@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 132" width="460" height="132" role="img" aria-label="spatial-join-bench">
+  <rect width="460" height="132" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="459" height="131" fill="none" stroke="#CFD8EA" stroke-width="1"/>
+  <rect x="0" y="0" width="3.5" height="132" fill="#C82333"/>
+  <text x="20" y="28" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#C82333" font-weight="700">01 // ENGINE BENCHMARK</text>
+  <text x="440" y="28" text-anchor="end" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#52607D">v0.1.0 · CI</text>
+  <text x="20" y="58" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A">spatial-join-bench</text>
+  <text x="20" y="84" font-family="'DM Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">4-engine spatial join (DuckDB, Polars-ST, GeoPandas, SedonaDB)</text>
+  <text x="20" y="110" font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#4C3B82">38.94× adaptive clip()  ·  29–32× 64-vtx subdivision</text>
+</svg>
